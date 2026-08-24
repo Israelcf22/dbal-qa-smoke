@@ -1,0 +1,17 @@
+{
+  "name": "dbal-qa-smoke",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Smoke tests automatizados (fuera del proyecto principal de QA manual) para validar la migracion a Entra ID + Key Vault en DBAL.Service y DBAL.App.Service",
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test --project=api",
+    "test:ui": "playwright test --project=ui",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.0",
+    "@types/node": "^20.14.0",
+    "dotenv": "^16.4.5"
+  }
+}
